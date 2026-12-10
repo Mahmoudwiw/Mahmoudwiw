@@ -39,6 +39,7 @@
 | Project | Description | Tech Stack & Domain |
 | :--- | :--- | :--- |
 | 💊 **[Pharma Bridge - Odoo 19 ERP](https://github.com/Mahmoudwiw/odoo-pharma-system)** | End-to-end Odoo 19 ERP implementation for a pharmaceutical distribution company in Egypt (Automated AVCO Valuation, Accounting, Credit Control, FEFO, Cold Chain, Quality & Lot Traceability). | `Odoo 19` `Accounting` `ERP` `Supply Chain` `Quality` |
+| 📊 **[ITI Data Analytics & BI](https://github.com/Mahmoudwiw/iti-data-analytics-bi)** | Coursework showcase from the 144-hour ITI program: ER diagrams, SQL Server, SSIS, SSAS, Power BI, Tableau and statistics — including a full ERD study board. | `SQL Server` `SSIS` `SSAS` `Power BI` `Tableau` `Excel` |
 | 🚇 **NYC MTA Ridership Analysis** | *(Graduation Project - Team Pivot Pirates)* Cleaned and standardized heterogeneous time-series transit datasets (2020–2024) using SQL and built interactive Power BI dashboards to uncover operational patterns. | `SQL` `Power BI` `DAX` `Time-Series` `ETL` |
 | 🤖 **Customer Churn Prediction Pipeline** | *(University of Tokyo - Matsuo-Iwasawa Lab)* Built and audited an end-to-end churn prediction pipeline (EDA, feature engineering, Logistic Regression, Random Forest, Gradient Boosting) with strict data-leakage prevention. | `Python` `Scikit-Learn` `Machine Learning` `EDA` |
 | 🏈 **NFL Draft Prediction Ensemble** | Competitive ML pipeline optimizing ROC-AUC using an ensemble of Random Forest, XGBoost, LightGBM, and CatBoost tuned via Optuna. | `XGBoost` `LightGBM` `CatBoost` `Optuna` |
@@ -86,6 +87,8 @@
   - Data Analysis Track *(Recognized as Top Achiever)*
   - Odoo ERP Application Consultant Track
 - 🏛️ **Information Technology Institute (ITI)** – Business Intelligence Engineer (144-Hour Track)
+- 🎓 **McKinsey Forward Program** – Completed December 2026 (10/10 modules)
+- ☁️ **Microsoft DP-600 Fabric Analytics Engineer Associate** – in preparation (exam by December 2026)
 - ☁️ **Huawei Cloud Certified** – HCIA Big Data & AI | HCCDA-Big Data
 - 📜 **Google Data Analytics Professional Certificate** (in progress — Course 1 of 9 completed) & **IBM Data Analyst Professional Certificate**
 - 📜 **Applied Machine Learning Specialization** (Coursera) — in progress
