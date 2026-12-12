@@ -88,6 +88,7 @@
   - Odoo ERP Application Consultant Track
 - 🏛️ **Information Technology Institute (ITI)** – Business Intelligence Engineer (144-Hour Track)
 - 🎓 **McKinsey Forward Program** – Completed December 2026 (10/10 modules)
+- 📊 **Deloitte Australia Data Analytics Job Simulation (Forage)** – Completed December 2026
 - ☁️ **Microsoft DP-600 Fabric Analytics Engineer Associate** – in preparation (exam by December 2026)
 - ☁️ **Huawei Cloud Certified** – HCIA Big Data & AI | HCCDA-Big Data
 - 📜 **Google Data Analytics Professional Certificate** (in progress — Course 1 of 9 completed) & **IBM Data Analyst Professional Certificate**
